@@ -1,0 +1,27 @@
+{
+  "/predict-price": {
+    "Make": "Toyota",
+    "Type": "Land Cruiser",
+    "Year": 2010,
+    "Origin": "Saudi",
+    "Color": "White",
+    "Options": "Full",
+    "Engine_Size": 4.6,
+    "Fuel_Type": "Gas",
+    "Gear_Type": "Automatic",
+    "Mileage": 344000,
+    "Region": "Riyadh"
+  },
+  "/predict-class": {
+    "Make": "Toyota",
+    "Type": "Land Cruiser",
+    "Year": 2010,
+    "Origin": "Saudi",
+    "Color": "White",
+    "Options": "Full",
+    "Engine_Size": 4.6,
+    "Fuel_Type": "Gas",
+    "Mileage": 344000,
+    "Region": "Riyadh"
+  }
+}
